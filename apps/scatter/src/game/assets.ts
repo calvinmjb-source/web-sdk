@@ -189,6 +189,16 @@ export default {
 			scale: 2,
 		},
 	},
+	dominionBackground: {
+    type: 'sprite',
+    src: new URL('../../assets/dominion/background.png', import.meta.url).href,
+    preload: true,
+},
+dominionBonusBackground: {
+    type: 'sprite',
+    src: new URL('../../assets/dominion/background-bonus.png', import.meta.url).href,
+    preload: true,
+},
 	foregroundAnimation: {
 		type: 'spine',
 		src: {
